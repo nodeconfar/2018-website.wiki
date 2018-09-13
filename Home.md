@@ -1,3 +1,5 @@
+# Desafíos 2018
+
 Cada uno de los desafíos cuenta con un descuento de 50% en la entrada para la conferencia como premio. Aquellas personas que ya tienen una entrada no son elegibles para los premios y no serán consideradas a la hora de elegir ganadorxs.
 
 1. Convertir el sitio web (http://2018.nodeconf.com.ar) en una Progressive Web Application (PWA). Es requisito que el contenido del sitio web se pueda acceder de forma offline. Para elegir los ganadorxs se eligirá la solución que tenga la puntuación más alta en [Lighthouse](https://github.com/GoogleChrome/lighthouse) y en caso de que haya empate ganará la persona que abrió el pull request primero.
